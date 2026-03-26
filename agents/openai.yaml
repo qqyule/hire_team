@@ -1,0 +1,4 @@
+interface:
+  display_name: "hire_team"
+  short_description: "Scaffold a Scout/Writer/Producer OpenClaw content team"
+  default_prompt: "Create a bilingual Scout/Writer/Producer OpenClaw team in my workspace and show the next setup steps."

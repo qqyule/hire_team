@@ -1,0 +1,14 @@
+{
+  "name": "hire_team",
+  "version": "0.1.0",
+  "private": false,
+  "description": "OpenClaw skill that scaffolds a Scout/Writer/Producer content team.",
+  "type": "commonjs",
+  "scripts": {
+    "demo": "node scripts/init-team.js --target-dir ./demo-output --team-prefix hire_team --lang bilingual",
+    "check": "node --check scripts/init-team.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
